@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Overview — Sara Abdelhady</title>
+    <style>
+        :root {
+            --bg: #0f1117;
+            --card: #161920;
+            --accent: linear-gradient(135deg, #6d28d9, #0ea5e9);
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Inter, system-ui, sans-serif
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            padding: 34px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .logo .icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--accent);
+            display: grid;
+            place-items: center;
+            font-weight: 700;
+            color: #fff;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3)
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 700
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 14px;
+            margin-left: 18px
+        }
+
+        nav a:hover {
+            color: #fff
+        }
+
+        .card {
+            background: var(--card);
+            padding: 26px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3)
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 26px;
+            margin-bottom: 36px
+        }
+
+        .hero h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+            background: var(--accent);
+            -webkit-background-clip: text;
+            color: transparent
+        }
+
+        .subtitle {
+            color: var(--muted);
+            margin-bottom: 16px
+        }
+
+        .features {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 18px
+        }
+
+        .feature {
+            flex: 1 1 150px;
+            background: #1b1f27;
+            padding: 14px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05)
+        }
+
+        .feature strong {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 4px
+        }
+
+        .feature p {
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        .profile {
+            text-align: center;
+            background: linear-gradient(135deg, rgba(109, 40, 217, 0.14), rgba(14, 165, 233, 0.12));
+            padding: 22px;
+            border-radius: 16px
+        }
+
+        .avatar {
+            width: 90px;
+            height: 90px;
+            border-radius: 18px;
+            background: var(--accent);
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+            font-weight: 700;
+            margin: auto;
+            margin-bottom: 10px;
+            color: white
+        }
+
+        .name {
+            font-weight: 700;
+            margin-bottom: 4px
+        }
+
+        .role {
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 20px
+        }
+
+        .cta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 28px
+        }
+
+        button {
+            padding: 10px 16px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            color: white;
+            background: var(--accent)
+        }
+
+        button.secondary {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text)
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 30px
+        }
+
+        @media(max-width:900px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:520px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="icon">AI</div>
+                <h1>Artificial Intelligence Overview</h1>
+            </div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="card">
+                <h2>The Future Starts with AI</h2>
+                <p class="subtitle">Artificial Intelligence is reshaping our world — from automation and image
+                    generation to advanced language models and predictive systems.</p>
+
+                <div class="features">
+                    <div class="feature">
+                        <strong>Machine Learning</strong>
+                        <p>Systems that learn from data and improve over time.</p>
+                    </div>
+                    <div class="feature">
+                        <strong>Natural Language Processing</strong>
+                        <p>Understanding and generating human language at scale.</p>
+                    </div>
+                    <div class="feature">
+                        <strong>Computer Vision</strong>
+                        <p>Analyzing and interpreting images and video.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top:18px;display:flex;gap:10px">
+                    <button>Learn More</button>
+                    <button class="secondary">See Examples</button>
+                </div>
+            </div>
+
+            <aside class="profile card">
+                <div class="avatar">S</div>
+                <div class="name">Sara Abdelhady</div>
+                <div class="role">Tech Enthusiast • AI Content Creator</div>
+                <p class="subtitle" style="margin-top:10px">Modern AI introduction page</p>
+            </aside>
+        </section>
+
+        <section id="about" class="card">
+            <h3>What Is Artificial Intelligence?</h3>
+            <p class="subtitle">AI aims to build systems that think, analyze, and make decisions like humans — but
+                faster, smarter, and more efficiently. It's transforming medicine, business, education, and even
+                creativity.</p>
+        </section>
+
+        <section id="features" class="grid">
+            <div class="card">
+                <h4>Healthcare</h4>
+                <p class="subtitle">Faster diagnosis, medical image analysis, and predictive care.</p>
+            </div>
+            <div class="card">
+                <h4>E-Commerce</h4>
+                <p class="subtitle">Personalized shopping, smart recommendations, and chatbots.</p>
+            </div>
+            <div class="card">
+                <h4>Creative Media</h4>
+                <p class="subtitle">AI-generated images, writing assistance, and video editing.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="card cta">
+            <div>
+                <strong>Want a page like this?</strong>
+                <p class="subtitle" style="margin-top:6px">I can customize colors, layout, or add your own images.</p>
+            </div>
+            <button>Contact Me</button>
+        </section>
+
+        <footer>
+            © <strong>Sara Abdelhady</strong> — Modern AI Intro Page
+        </footer>
+    </div>
+</body>
+
+</html>
